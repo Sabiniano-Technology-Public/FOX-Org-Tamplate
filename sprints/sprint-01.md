@@ -1,9 +1,9 @@
-# Sprint 01 — prove the loop
+# Sprint 01 — keyword search
 
 **Dates:** 2026-12-08 → 2026-12-21 (14 days)
-**Goal:** ship keyword search through the full FOX loop — proposal, task graph,
-gated close, regenerated state — so the template demonstrates a complete cycle
-rather than a folder of empty structures.
+**Goal:** ship keyword search through the full loop — proposal, task list,
+gated close, regenerated state — so the repository contains one complete cycle
+with its real artefacts.
 
 ## Budget
 

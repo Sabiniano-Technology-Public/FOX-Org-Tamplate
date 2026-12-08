@@ -28,7 +28,7 @@ whitelabel:
   product_name: FOX Mission Control
   short_prefix: FOX
   org_name: Your Org
-  tagline: Zero-Install Spec-Driven AI Orchestration
+  tagline: Project state in plain files, versioned with the code
   logo_url: ./assets/logo.png
   favicon_url: ./assets/favicon.png
   custom_domain:

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="FOX — a fox with a pipe" width="320">
+  <img src="assets/logo.png" alt="FOX logo" width="320">
 </p>
 
 # FOX Org Template
@@ -7,145 +7,155 @@
 <p align="center">
   <a href="https://github.com/new?template_name=FOX-Org-Tamplate&template_owner=Sabiniano-Technology-Public"><img src="https://img.shields.io/badge/use%20this-template-2ea44f?style=for-the-badge" alt="Use this template"></a>
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT">
-  <img src="https://img.shields.io/badge/FOX-governed-f97316" alt="FOX governed">
-  <img src="https://img.shields.io/badge/zero--install-yes-brightgreen" alt="Zero install">
 </p>
 
-A starting point for a project governed by **[FOX — Focus Orchestration &
-eXecution](https://github.com/Sabiniano-Technology-Public/FOX-Framework-Public)**:
-specs, a dependency-aware task graph, architectural decisions, sprints,
-evidence and risk registers, and one universal operating manual that every AI
-coding agent reads.
+<!-- FOX:STATUS:START -->
+**Open change proposals:** 1 · **Ready tasks:** 1/4 · **Open gaps:** 1 · **Open discrepancies:** 0 · _Updated 2026-12-08T02:20:00.000Z_
+<!-- FOX:STATUS:END -->
 
-Click **Use this template** to start a repo that is already FOX-shaped.
+A starting point for a repository tracked by
+**[FOX](https://github.com/Sabiniano-Technology-Public/FOX-Framework-Public)**:
+change proposals, a dependency-aware task list, decision records, sprint
+budgets, evidence and risk registers, and one operating manual that every AI
+coding tool reads. All of it is plain Markdown, YAML and JSONL in Git.
+
+Click **Use this template** to start a repository that already has that
+structure.
 
 ---
 
-## What you get
+## What is in the template
 
-A small, working project (`src/` + `test/`, no dependencies) and the governance
-files FOX reads, all as plain Markdown, YAML and JSONL in Git:
+A working sample project (`src/` + `test/`, no dependencies) and the files FOX
+reads:
 
 ```
-THE_DEN.md              global laws every agent reads first (the constitution)
-AGENTS.md               universal operating manual, mirrored to each AI tool
-fox.config.yaml         single source of truth: licensing, sprints, branding
-tracks/                 living specs — the current state of the system
-scouts/                 active change proposals (why / how / tasks)
-.beads/issues.jsonl     dependency-aware task graph
-lore/                   numbered architecture decision records
-sprints/                agile sprints with token and USD budgets
-evidence/               provenance register + unresolved discrepancies
-risk/gaps.jsonl         known risks, gaps and unproven assumptions
-authority/register.jsonl  cross-repo "who is canonical for this subject"
-sessions/               dated, redacted per-agent narrative logs
-TRAILS.md               generated status strip (state of the repo)
-REPO_MAP.md             compact file index so agents do not read the whole tree
-COMMANDS.md             the repo's real build/test commands
+THE_DEN.md                repository rules every agent reads first
+AGENTS.md                 agent manual, mirrored to each AI tool
+fox.config.yaml           licensing, sprint budgets, branding
+tracks/                   current behaviour, one file per capability area
+scouts/                   change proposals (proposal, design, tasks)
+.beads/issues.jsonl       task list with dependencies
+lore/                     numbered decision records
+sprints/                  sprint scope with token and USD budgets
+evidence/                 source records and unresolved discrepancies
+risk/gaps.jsonl           known risks and unproven assumptions
+authority/register.jsonl  which repository is canonical for a subject
+sessions/                 dated, redacted session notes
+TRAILS.md                 generated status summary
+REPO_MAP.md               generated file index
+COMMANDS.md               this repository's real commands
 ```
 
-There is no database, no server, and nothing to install to read any of it.
-Every file here is reviewable in a pull request.
+Reading any of it needs no database, no server and no install step.
 
-## Start a project from this template
+## Start a repository from this template
 
-**Fastest path — hand it to your agent.** Create the repo, then paste this
-into Claude Code, Codex, Gemini CLI, Cursor, Copilot or any agent that can run
-a shell, from inside it:
+**With an agent.** Create the repository, then give your agent this from inside
+it:
 
-> This repo is already FOX-shaped. Install the FOX CLI from
+> This repository already has FOX's file layout. Install the FOX CLI from
 > https://github.com/Sabiniano-Technology-Public/FOX-Framework-Public, run
-> `./bin/fox doctor`, then show me what is unblocked.
+> `./bin/fox doctor`, then `./bin/fox ready`, and tell me what is unblocked.
 
-The agent reads `AGENTS.md` (the manual) and `THE_DEN.md` (the laws) itself —
-that is the whole handover. Every rule it must follow is already a file in
-this repo, so two different tools land on the same behaviour.
+The agent reads `AGENTS.md` (the manual) and `THE_DEN.md` (the rules). Every
+rule it has to follow is a file in the repository, so two different tools read
+the same text.
 
-**Or do it by hand** — four steps:
+**By hand.** Four steps:
 
-1. **Use this template** → create your repo (do not fork; you want a fresh
-   history).
-2. Install the FOX CLI inside your new repo:
+1. **Use this template** → create your repository. Do not fork it; you want a
+   fresh history.
+
+2. Install the FOX CLI inside the new repository. Download the script, read it,
+   then run it — it is fetched over HTTPS and nothing verifies it for you:
 
    ```sh
    # macOS / Linux
-   curl -fsSL https://raw.githubusercontent.com/Sabiniano-Technology-Public/FOX-Framework-Public/main/install.sh | sh
-
-   # Windows PowerShell
-   irm https://raw.githubusercontent.com/Sabiniano-Technology-Public/FOX-Framework-Public/main/install.ps1 | iex
+   curl -fsSL -o install.sh https://raw.githubusercontent.com/Sabiniano-Technology-Public/FOX-Framework-Public/main/install.sh
+   sh install.sh
    ```
 
-   FOX plans before it writes, never touches your default branch (it applies on
-   `fox/bootstrap`), and is additive only — files you already have, like the
-   ones in this template, are kept.
-3. Check the environment and see what is unblocked:
+   ```powershell
+   # Windows PowerShell
+   irm https://raw.githubusercontent.com/Sabiniano-Technology-Public/FOX-Framework-Public/main/install.ps1 -OutFile install.ps1
+   .\install.ps1
+   ```
+
+   The script prints the source ref, the resolved commit, the sha256 of
+   `bin/fox` and every path it would touch, then asks before writing. `FOX_REF`
+   pins a tag, branch or commit, and `FOX_BIN_SHA256` aborts the install if the
+   fetched `bin/fox` does not match. It applies on the `fox/bootstrap` branch
+   and keeps the files already here.
+
+3. Check the environment and list unblocked tasks:
 
    ```sh
-   ./bin/fox doctor    # git + Node 18+ and repo health
+   ./bin/fox doctor    # git, Node.js 18+ and repository health
    ./bin/fox ready     # tasks whose dependencies are all closed
    ./bin/fox tui       # optional terminal dashboard
    ```
 
-4. Replace the sample project with yours, then regenerate the derived docs:
+4. Replace the sample project with your own, then regenerate the derived
+   files:
 
    ```sh
-   ./bin/fox introspect   # rewrite COMMANDS.md from your real package.json / Makefile
-   ./bin/fox sync         # rewrite TRAILS.md, REPO_MAP.md and the README status strip
+   ./bin/fox introspect   # rewrite COMMANDS.md from package.json / Makefile
+   ./bin/fox sync         # rewrite TRAILS.md, REPO_MAP.md and the README status block
    ```
 
-## The daily loop
+## The loop
 
-| Step | Command | What it means |
+| Step | Command | Result |
 |---|---|---|
-| Propose | `./bin/fox scout new add-note-search` | A change starts as a written proposal, not a commit |
-| Plan | `./bin/fox bead-new "Search notes by keyword"` | The proposal becomes one or more tasks with dependencies |
-| Pick | `./bin/fox ready` → `./bin/fox claim bd-xxxxxx` | Work only on what is unblocked and claimed |
-| Prove | `./bin/fox close bd-xxxxxx --evidence "…"` | Closure is gated by evidence, test results or scope |
-| Record | `./bin/fox lore "Use plain files over a database"` | Decisions that supersede prior ones get a numbered record |
-| Wrap up | `./bin/fox sync && ./bin/fox handoff` | Regenerate state, leave a summary for the next session |
+| Propose | `./bin/fox scout new add-note-search` | `scouts/add-note-search/` with proposal, design and tasks |
+| Plan | `./bin/fox bead-new "Search notes by keyword"` | One task in `.beads/issues.jsonl` |
+| Pick | `./bin/fox ready`, then `./bin/fox claim bd-xxxxxx` | The task is in progress and assigned |
+| Prove | `./bin/fox close bd-xxxxxx --evidence "…"` | The task closes only if its gate is satisfied |
+| Record | `./bin/fox lore "Use plain files over a database"` | A numbered record in `lore/` |
+| Wrap up | `./bin/fox sync && ./bin/fox handoff` | Regenerated status files and `HANDOFF.md` |
 
-The sample scout (`scouts/add-note-search/`) and task graph
-(`.beads/issues.jsonl`) in this template are a worked example of that loop —
-delete them when you start.
+The sample scout (`scouts/add-note-search/`) and task list
+(`.beads/issues.jsonl`) are a worked example of the loop. Delete them when you
+start.
 
-## The guardrails, in one table
+## Gates
 
-| Guardrail | Flag or command | What it stops |
+| Gate | Created with | Effect |
 |---|---|---|
-| Evidence gate | `bead-new --require-evidence`, `close --evidence` | Closing work on "it works, trust me" |
-| TDD gate | `bead-new --require-test-first`, `close --test-evidence` | Merging a fix with no recorded test result |
-| Scope gate | `bead-new --scope "src/**,test/**"`, `scope check` | Unrelated files riding along in a commit |
-| Secret hooks | pre-commit / pre-push | API keys and private keys entering history |
-| Decision staleness | `lore stale --days 90`, `lore review` | Architecture nobody has re-read in months |
+| Evidence | `bead-new --require-evidence` | `close` needs `--evidence "<link or note>"` |
+| Test result | `bead-new --require-test-first` | `close` needs `--test-evidence "<command -> result>"` |
+| Scope | `bead-new --scope "src/**,test/**"` | `scope check` lists staged files outside those paths |
+| Secrets | pre-commit and pre-push hooks | commits containing API-key or private-key shaped lines are rejected |
+| Decision review | `lore stale --days 90`, `lore review <id>` | decision records not reviewed within that window |
 
-Bypasses exist (`FOX_ALLOW_SECRET=1`, `close --force`) but they are logged,
-visible exceptions, never the normal path — see `THE_DEN.md` §8.
+Overrides exist (`FOX_ALLOW_SECRET=1`, `close --force`) and are recorded — see
+`THE_DEN.md` §8.
 
-## Multi-agent by default
+## Several agents in one repository
 
-`AGENTS.md` is the single manual; `CLAUDE.md`, `GEMINI.md`,
+`AGENTS.md` is the manual. `CLAUDE.md`, `GEMINI.md`,
 `.github/copilot-instructions.md` and the other mirrors point at it, so Claude
-Code, Codex, Gemini CLI, Cursor, Copilot, Qwen, OpenCode and Windsurf all work
-from the same rules. `./bin/fox mcp setup` additionally generates ready-to-copy
-MCP client configs so agents can call FOX as tools instead of shelling out.
+Code, Codex, Gemini CLI, Cursor, Copilot, Qwen, OpenCode and Windsurf read the
+same rules. `./bin/fox mcp setup` also writes MCP client configs, so an agent
+can call FOX as tools instead of shelling out.
 
-## What this template is not
+## Scope
 
-- **Not the framework.** The `fox` CLI, its tests and its docs live in the
-  [FOX framework repo](https://github.com/Sabiniano-Technology-Public/FOX-Framework-Public),
-  which is also where the [guided tour](https://sabiniano-technology-public.github.io/FOX-Framework-Public/)
-  lives — read it before you start so the files below make sense.
-- **Not a stack choice.** Nothing here assumes a language or a cloud. The
-  sample is Node because Node is the one runtime FOX itself needs.
-- **Not real data.** The tasks, sources, gaps and session log are illustrative.
-  Every name in them is a placeholder.
+- **Not the framework.** The `fox` CLI, its tests and its documentation live in
+  the [FOX framework repository](https://github.com/Sabiniano-Technology-Public/FOX-Framework-Public),
+  along with the [guided tour](https://sabiniano-technology-public.github.io/FOX-Framework-Public/).
+- **Not a stack choice.** Nothing here assumes a language or a cloud provider.
+  The sample is Node because FOX itself requires Node.
+- **Not real data.** The tasks, sources, risks and session log are
+  illustrative; every name in them is a placeholder.
 
 ## License
 
-MIT — see [LICENSE](LICENSE). FOX is MIT too, but independent: it is not
-affiliated with Anthropic, OpenAI, Google, or Microsoft/GitHub.
+MIT — see [LICENSE](LICENSE). FOX is MIT as well and is not affiliated with
+Anthropic, OpenAI, Google, or Microsoft/GitHub.
 
 ---
 
-**Live tour:** https://sabiniano-technology-public.github.io/FOX-Framework-Public/  
+**Live tour:** https://sabiniano-technology-public.github.io/FOX-Framework-Public/
 **All my links:** https://links.sabiniano.tech/

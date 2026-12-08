@@ -1,10 +1,10 @@
-# THE DEN — Global Laws &amp; Guardrails
+# THE DEN — Repository Rules
 
-_The one supreme-law file for this repo. Every AI coding agent reads it before
+_The rules for this repository. Every AI coding agent reads this file before
 planning or writing code, and every human change is expected to respect it._
 
-_Edit deliberately: this file changes rarely. If a rule here needs to move,
-that is a decision worth a `lore/` record._
+_This file changes rarely. Changing a rule here is a decision worth a `lore/`
+record._
 
 ## 1. Licensing
 
@@ -14,26 +14,26 @@ copy of this rule is `fox.config.yaml#licensing`; keep the two in step.
 
 ## 2. Stack & portability
 
-- **Zero-install by default.** No dependency should be required just to read
-  the repo's state — that state is Markdown, YAML, JSON and JSONL.
+- **Plain files by default.** Reading the repository's state must not require
+  installing anything: that state is Markdown, YAML, JSON and JSONL.
 - **No secrets in Git.** Credentials belong in a secret manager or the
   platform's environment settings, never in a tracked file. The pre-commit and
-  pre-push hooks scan for secret-shaped lines; do not bypass them to "get the
-  commit through".
+  pre-push hooks scan for secret-shaped lines; do not bypass them to get a
+  commit through.
 - **Cross-platform.** Assume Linux, macOS and Windows contributors. Prefer
   POSIX shell and Node where scripting is needed; avoid symlink-only designs.
 
 ## 3. Spec discipline
 
 - **No production code change without an open scout** in `scouts/<slug>/`
-  describing the why, the how and the tasks — unless it is a genuine one-line
-  fix, in which case say so in the commit message.
+  describing the reason, the approach and the tasks — unless it is a genuine
+  one-line fix, in which case say so in the commit message.
 - **`tracks/` describes the present, `scouts/` describes a proposed future.**
   When a scout ships, fold its outcome into the relevant track and archive the
   scout; do not leave both describing the same thing differently.
 - **A decision that reverses an earlier one gets a numbered record in
-  `lore/`**, referencing the record it supersedes. Never quietly contradict an
-  accepted decision in code.
+  `lore/`**, referencing the record it supersedes. Never contradict an accepted
+  decision in code without recording why.
 
 ## 4. Task discipline
 
@@ -54,27 +54,27 @@ Sprints carry a token budget and a USD budget (`sprints/`, defaults in
 `fox.config.yaml#agile`). At 80% spend, stop starting new work in the sprint and
 report the overrun in the sprint file rather than silently continuing.
 
-## 6. Evidence, risk &amp; authority
+## 6. Evidence, risk & authority
 
 - **A claim that could be wrong traces to a numbered source** in
   `evidence/sources.jsonl`. Precedence, strongest first: `live_read` >
   `dated_result` > `audit_runbook` > `design_conversation` >
   `generated_illustration`.
 - **When two sources disagree, record it** in `evidence/discrepancies.jsonl`
-  instead of silently picking a favourite. It stays open until reconciled.
+  instead of quietly picking one. It stays open until reconciled.
 - **A known exposure goes in `risk/gaps.jsonl`** with a severity and an owner.
   A gap is a known risk, not a committed unit of work — that is what the task
-  graph is for.
-- **Check `authority/register.jsonl` before claiming this repo is canonical**
-  for a subject another repo may also cover. If another repo owns it, point at
-  that repo instead of duplicating or contradicting it.
+  list is for.
+- **Check `authority/register.jsonl` before claiming this repository is
+  canonical** for a subject another repository may also cover. If another repo
+  owns it, point at that repo instead of duplicating or contradicting it.
 - **Non-trivial sessions leave a dated entry** in `sessions/<agent>/<date>.md`:
   what happened, what was decided, what is still open. Never write a real
   secret into one.
 
 ## 7. Named anti-patterns
 
-An agent working here avoids these by name, not just "tries to write good code":
+An agent working here avoids these by name:
 
 - **Scope creep** — touching files the claimed task did not describe.
 - **Silent assumptions** — filling a gap in the spec with a guess instead of
@@ -85,8 +85,8 @@ An agent working here avoids these by name, not just "tries to write good code":
 - **Reviving stale decisions silently** — revisit a `lore/` record openly and
   record the new one, rather than drifting away from it in code.
 
-## 8. Attribution &amp; independence
+## 8. Attribution & independence
 
 FOX is independent and not affiliated with Anthropic, OpenAI, Google, or
-Microsoft/GitHub. When this repo adopts third-party ideas, say so in a
+Microsoft/GitHub. When this repository adopts third-party ideas, say so in a
 `lore/` record or the README rather than presenting them as original.
