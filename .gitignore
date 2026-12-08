@@ -1,0 +1,9 @@
+node_modules/
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Local-only: FOX task locks coordinate one checkout, not branches or clones.
+# They are intentionally not shared through Git.
+.locks/

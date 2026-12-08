@@ -1,0 +1,14 @@
+{
+  "name": "fox-org-template",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A FOX-governed starting point: specs, task graph, decisions, evidence, and a dependency-free sample project.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

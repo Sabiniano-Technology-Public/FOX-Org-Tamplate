@@ -1,0 +1,2 @@
+{"id":"S-001","claim":"`node --test` runs the full sample suite with zero dependencies","tier":"live_read","source":"npm test, locally, 2026-12-08","captured":"2026-12-08"}
+{"id":"S-002","claim":"The template's task graph has four tasks and one ready","tier":"dated_result","source":"./bin/fox ready, 2026-12-08","captured":"2026-12-08"}

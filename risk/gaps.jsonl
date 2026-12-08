@@ -1,0 +1,1 @@
+{"id":"G-001","gap":"Search folds case with toLowerCase(), which is not locale-aware","consequence":"Turkish dotless i and similar cases could miss matches in non-English notes","severity":"medium","owner":"@maintainer","status":"open","opened":"2026-12-08","closure_plan":"Use localeCompare or Intl.Collator if the demo grows into real use"}
