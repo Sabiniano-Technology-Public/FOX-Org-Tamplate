@@ -49,6 +49,20 @@ Every file here is reviewable in a pull request.
 
 ## Start a project from this template
 
+**Fastest path — hand it to your agent.** Create the repo, then paste this
+into Claude Code, Codex, Gemini CLI, Cursor, Copilot or any agent that can run
+a shell, from inside it:
+
+> This repo is already FOX-shaped. Install the FOX CLI from
+> https://github.com/Sabiniano-Technology-Public/FOX-Framework-Public, run
+> `./bin/fox doctor`, then show me what is unblocked.
+
+The agent reads `AGENTS.md` (the manual) and `THE_DEN.md` (the laws) itself —
+that is the whole handover. Every rule it must follow is already a file in
+this repo, so two different tools land on the same behaviour.
+
+**Or do it by hand** — four steps:
+
 1. **Use this template** → create your repo (do not fork; you want a fresh
    history).
 2. Install the FOX CLI inside your new repo:
