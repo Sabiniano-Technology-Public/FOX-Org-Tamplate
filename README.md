@@ -5,7 +5,7 @@
 # FOX Org Template
 
 A starting point for a project governed by **[FOX — Focus Orchestration &
-eXecution](https://github.com/xgrayfoxss21/FOX-Framework---Focus-Orchestration-eXecution)**:
+eXecution](https://github.com/Sabiniano-Technology-Public/FOX-Framework-Public)**:
 specs, a dependency-aware task graph, architectural decisions, sprints,
 evidence and risk registers, and one universal operating manual that every AI
 coding agent reads.
@@ -48,10 +48,10 @@ Every file here is reviewable in a pull request.
 
    ```sh
    # macOS / Linux
-   curl -fsSL https://raw.githubusercontent.com/xgrayfoxss21/FOX-Framework---Focus-Orchestration-eXecution/main/install.sh | sh
+   curl -fsSL https://raw.githubusercontent.com/Sabiniano-Technology-Public/FOX-Framework-Public/main/install.sh | sh
 
    # Windows PowerShell
-   irm https://raw.githubusercontent.com/xgrayfoxss21/FOX-Framework---Focus-Orchestration-eXecution/main/install.ps1 | iex
+   irm https://raw.githubusercontent.com/Sabiniano-Technology-Public/FOX-Framework-Public/main/install.ps1 | iex
    ```
 
    FOX plans before it writes, never touches your default branch (it applies on
@@ -111,7 +111,7 @@ MCP client configs so agents can call FOX as tools instead of shelling out.
 ## What this template is not
 
 - **Not the framework.** The CLI, its tests and its docs live in the
-  [FOX framework repo](https://github.com/xgrayfoxss21/FOX-Framework---Focus-Orchestration-eXecution).
+  [FOX framework repo](https://github.com/Sabiniano-Technology-Public/FOX-Framework-Public).
   For the guided tour, see
   [FOX-Framework-Public](https://github.com/Sabiniano-Technology-Public/FOX-Framework-Public).
 - **Not a stack choice.** Nothing here assumes a language or a cloud. The

@@ -57,7 +57,7 @@ rules cannot drift between tools.
 ## If FOX is not installed yet
 
 This template ships the state, not the CLI. Install FOX from the
-[framework repo](https://github.com/xgrayfoxss21/FOX-Framework---Focus-Orchestration-eXecution)
+[framework repo](https://github.com/Sabiniano-Technology-Public/FOX-Framework-Public)
 (`install.sh` / `install.ps1`) — it plans first, applies on `fox/bootstrap`,
 and keeps the files already here. Until then, treat the files in this repo as
 the source of truth and edit them by hand: the formats are plain Markdown,
