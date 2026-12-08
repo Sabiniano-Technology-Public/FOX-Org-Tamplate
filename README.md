@@ -4,6 +4,13 @@
 
 # FOX Org Template
 
+<p align="center">
+  <a href="https://github.com/new?template_name=FOX-Org-Tamplate&template_owner=Sabiniano-Technology-Public"><img src="https://img.shields.io/badge/use%20this-template-2ea44f?style=for-the-badge" alt="Use this template"></a>
+  <img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT">
+  <img src="https://img.shields.io/badge/FOX-governed-f97316" alt="FOX governed">
+  <img src="https://img.shields.io/badge/zero--install-yes-brightgreen" alt="Zero install">
+</p>
+
 A starting point for a project governed by **[FOX — Focus Orchestration &
 eXecution](https://github.com/Sabiniano-Technology-Public/FOX-Framework-Public)**:
 specs, a dependency-aware task graph, architectural decisions, sprints,
@@ -110,10 +117,10 @@ MCP client configs so agents can call FOX as tools instead of shelling out.
 
 ## What this template is not
 
-- **Not the framework.** The CLI, its tests and its docs live in the
-  [FOX framework repo](https://github.com/Sabiniano-Technology-Public/FOX-Framework-Public).
-  For the guided tour, see
-  [FOX-Framework-Public](https://github.com/Sabiniano-Technology-Public/FOX-Framework-Public).
+- **Not the framework.** The `fox` CLI, its tests and its docs live in the
+  [FOX framework repo](https://github.com/Sabiniano-Technology-Public/FOX-Framework-Public),
+  which is also where the [guided tour](https://sabiniano-technology-public.github.io/FOX-Framework-Public/)
+  lives — read it before you start so the files below make sense.
 - **Not a stack choice.** Nothing here assumes a language or a cloud. The
   sample is Node because Node is the one runtime FOX itself needs.
 - **Not real data.** The tasks, sources, gaps and session log are illustrative.
@@ -123,3 +130,8 @@ MCP client configs so agents can call FOX as tools instead of shelling out.
 
 MIT — see [LICENSE](LICENSE). FOX is MIT too, but independent: it is not
 affiliated with Anthropic, OpenAI, Google, or Microsoft/GitHub.
+
+---
+
+**Live tour:** https://sabiniano-technology-public.github.io/FOX-Framework-Public/  
+**All my links:** https://links.sabiniano.tech/
