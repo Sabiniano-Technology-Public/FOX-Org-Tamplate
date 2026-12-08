@@ -29,8 +29,8 @@ whitelabel:
   short_prefix: FOX
   org_name: Your Org
   tagline: Zero-Install Spec-Driven AI Orchestration
-  logo_url: ./assets/logo.svg
-  favicon_url: ./assets/favicon.svg
+  logo_url: ./assets/logo.png
+  favicon_url: ./assets/favicon.png
   custom_domain:
   theme:
     preset: ember

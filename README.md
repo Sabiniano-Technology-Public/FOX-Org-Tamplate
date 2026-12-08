@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="FOX — a fox with a pipe" width="320">
+</p>
+
 # FOX Org Template
 
 A starting point for a project governed by **[FOX — Focus Orchestration &
