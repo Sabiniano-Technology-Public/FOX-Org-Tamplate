@@ -24,6 +24,8 @@ structure.
 
 ---
 
+Start your team roadmap in [MILESTONES.md](MILESTONES.md). Replace the fictional examples with outcomes and evidence in your own repository.
+
 ## What is in the template
 
 A working sample project (`src/` + `test/`, no dependencies) and the files FOX
