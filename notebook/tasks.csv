@@ -1,0 +1,5 @@
+Task,ID,Status,Depends on,Proposal,Priority,Owner,Description
+Add keyword search to the notes store,bd-7f3a91,in_progress,,add-note-search,high,claude-code,Case-insensitive substring search over note text; no new dependencies.
+Expose search in the CLI,bd-2c8de4,open,bd-7f3a91,add-note-search,normal,,"`node src/cli.mjs search <term>` printing matches, one per line."
+Document the notes CLI,bd-91b0ff,open,bd-2c8de4,add-note-search,low,,Update tracks/notes-cli.md once search ships.
+Replace the sample project with your own,bd-1a4c05,open,,,normal,,"Delete src/, test/ and the sample scout; keep the governance files."

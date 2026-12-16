@@ -26,6 +26,36 @@ structure.
 
 Start your team roadmap in [MILESTONES.md](MILESTONES.md). Replace the fictional examples with outcomes and evidence in your own repository.
 
+## Bring a project into Offidia
+
+Use these files directly in Git or work with a local copy in
+[Offidia](https://cr545l.github.io/offidia/#p/p-start), an optional notebook
+by [cr545l](https://github.com/cr545l/offidia). The starter uses the fictional
+notes project. No connection to your repository is needed.
+
+| File | What to do |
+| --- | --- |
+| [Native Offidia notebook](notebook/fox-project.html) | Import the board, dependency links, plan, calendar, docs and review pages together. |
+| [Project home](notebook/start.md) | Follow the task sequence, find the relevant docs and prepare a handoff. |
+| [Task board data](notebook/tasks.csv) | Group the four sample tasks by status and inspect dependencies. |
+| [Review worksheet](reviews/template.md) | Copy it for one candidate and compare three fresh runs with the reviewer's expected result. |
+| [Worked example](reviews/example.md) | See why a missed match on the second run puts the change on hold. |
+
+**Quick start** — Download the raw `fox-project.html`. In an editable
+Offidia notebook choose **Import → From offidia…** and select **Project
+desk** with its children. Open a card to see the checklist. Set a date in
+**Plan** to put the card on **Deadlines**. The CSV is an alternative for
+teams that want to design their own board. Import the board only once.
+
+**For individual pages** — Download the raw files. In an editable local Offidia notebook, choose
+**Import** for the Markdown pages and import the CSV as a new database.
+Keep **ID** and **Depends on** as text. The worksheet documents the checks
+your runner must enforce. It cannot create a sandbox or approve a change.
+
+Git remains the source of truth. There is no automatic sync. Review proposed
+changes by task ID before recording them in Git. Keep private material out
+of shared notebooks and use only reviewed, sanitized copies for import.
+
 ## What is in the template
 
 A working sample project (`src/` + `test/`, no dependencies) and the files FOX
