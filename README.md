@@ -51,6 +51,16 @@ COMMANDS.md               this repository's real commands
 
 Reading any of it needs no database, no server and no install step.
 
+## Private CI and FoxForge Guard
+
+A new private repository in Sabiniano-Technology-Public inherits the [sample tests](.github/workflows/ci.yml) and [FoxForge Guard](.github/workflows/foxforge-guard.yml). Both use the organization's designated self-hosted Linux runner. The sample still runs on Node 20 and 22. Replace the sample with project-specific tests while keeping Guard separate.
+
+For a same-repository pull request into `main`, Guard checks the current source revision, target revision, private origin and runner identity. Use a standard GitHub merge commit after the checks pass. Guard then looks for the linked merge and earlier self-hosted result. An unexpected push is flagged after it happens. Guard cannot prevent server writes or grant merge approval.
+
+Keep the default branch named `main`, or update both workflow branch filters to match your chosen branch. Before relying on the checks, confirm that the private repository can access the designated runner. For the first change, verify both Node tests and Guard on the exact PR head, then inspect the push audit after merging.
+
+The public template, forks from other repositories and projects outside this organization do not run these jobs on the organization's runners. Verify the sample locally with `npm test` in an isolated checkout before accepting template changes. Keep runner access restricted to trusted private repositories.
+
 ## Start a repository from this template
 
 **With an agent.** Create the repository, then give your agent this from inside
