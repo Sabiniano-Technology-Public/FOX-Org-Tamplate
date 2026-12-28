@@ -4,6 +4,8 @@
 
 # FOX Org Template
 
+[Built with FOX Framework](https://github.com/Sabiniano-Technology-Public/FOX-Framework-Public) · [Sabiniano Technology](https://sabiniano.tech/) · [Connect with Shiy](https://links.sabiniano.tech/)
+
 <p align="center">
   <a href="https://github.com/new?template_name=FOX-Org-Tamplate&template_owner=Sabiniano-Technology-Public"><img src="https://img.shields.io/badge/use%20this-template-2ea44f?style=for-the-badge" alt="Use this template"></a>
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT">
@@ -170,4 +172,3 @@ Anthropic, OpenAI, Google, or Microsoft/GitHub.
 ---
 
 **Live tour:** https://sabiniano-technology-public.github.io/FOX-Framework-Public/
-**All my links:** https://links.sabiniano.tech/
