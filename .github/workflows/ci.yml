@@ -1,21 +1,31 @@
 name: ci
-
 on:
   push:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   test:
-    runs-on: ubuntu-latest
+    if: >-
+      github.repository_owner == 'Sabiniano-Technology-Public' &&
+      github.event.repository.private &&
+      (github.event_name == 'push' ||
+       github.event.pull_request.head.repo.id == github.event.repository.id)
+    runs-on: [self-hosted, Linux, X64, sabiniano-ionos-runner]
+    timeout-minutes: 10
     strategy:
       matrix:
         node: ["20", "22"]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: ${{ matrix.node }}
-      # No install step: this template has no dependencies.
       - name: Test
         run: npm test
